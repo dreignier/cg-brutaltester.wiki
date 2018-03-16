@@ -1,3 +1,11 @@
+# Warning
+
+This page explain how to create an old referee for cg-brutaltester. Old games are all games created before Botters of the Galaxy and Ultimate Tic Tac Toe.
+
+If you want to use and old referee with cg-brutaltester, you have to use the `-o` flag. See the documentation for more details.
+
+# Introduction
+
 Your referee must be runnable with a command line (or you won't be able to give it to cg-brutaltester) and you have to use the standard input and output streams. The referee can output on the error stream for debug purposes or real errors. It will be stored in the log file of the game. cg-brutaltester is a very naive arena, and the referee must tell it how to work.
 
 # Setting a seed (optional)
